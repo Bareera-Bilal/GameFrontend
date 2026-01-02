@@ -101,6 +101,7 @@ function Register() {
     try {
       const res = await axios.post(
         "http://localhost:5046/api/User/Register", // corrected to http and backend port
+        // "https://g1-2i1p.onrender.com/api/User/Register",
         {
           Username: formData.username,
           Email: formData.email,
